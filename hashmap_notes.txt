@@ -1,0 +1,162 @@
+
+arrays:
+
+1 2 3 6 7
+0 1 2 3 4   size = 5
+
+operations:   append, insert, delete, sort, traversing, update, indexing
+
+how do you access..? 
+	index [ index ] nums[3] -----> access element located at index 3
+	time complexity: O(?)----> O(1)
+
+int array --> all data stored integers 
+
+32 bit--> 4 bytes
+ 1    2    3    6     7				  index 0       index 1			x-->y-->z
+1000 1004 1008 1012 1016			1000----1004  1004---1008  1008		contiguous store
+
+working index:
+
+nums[4]
+base address of index --> 1000
+any index ----> (base address + size of one block* (index)) a + c*b-----> O(1)
+
+
+
+1 2 3 4 5 6 7  n = 7
+
+1 2 3 4 5
+0       j   n-1				visit x 
+
+
+nested correct  
+target = x
+flag = 0
+for k in (0, j):
+	if nums[k] == x:
+		flag = 1
+		break
+if flag == 1:
+	print(...found..)
+else:
+	print(not found)
+
+lookup
+
+contains duplicate: 
+
+1 2 3 4 5 1
+
+lookup---> needed 
+
+
+
+
+
+def dup(nums):
+    n = len(nums)
+    for i in range(n):      # n
+        for j in range(i-1):    #n-1
+            if nums[j] == nums[i]:
+                return True
+    return False
+
+'''
+    O(n*n) --> O(n^2)
+'''
+
+lookup operation ----> O(n)
+
+1 2 3 4 5 6 8
+
+In sorted....--> O(logn)
+
+better than log --> constant time ---> O(1)
+
+---------HASHMAP--------
+
+lookup, frequency 
+a a b d
+a: 2 b:1 d:1
+
+also uses the array..... 
+
+key, value pair stores
+
+key should be unique....
+
+hashing ----> core of hashmap
+
+why student have an register no....?
+	register no ---> identify each student uniquely 
+
+    hash
+81 ----> 5
+
+90 ---> 3
+
+100 --> 0
+
+81, 90, 100 81
+5   6   0    5
+
+unique id --> index
+
+extra space --> O(n) ---> O(1)
+
+[100, -1, 89, 90, -1,  81]  n=6
+0     1   2   3   4   5
+
+
+key----> hash(key)----> unique id---> index for the array
+
+already visited ---> when hashmap[hash(key)] != -1 else not visited
+
+arr[index] ---> indexing--- O(1)
+
+
+
+hashmap in python----> dictionary
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
